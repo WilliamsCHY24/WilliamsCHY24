@@ -12,6 +12,8 @@
 
 [查看 Python 测试](./skills/last-item-check/scripts/test_stock.py) · 只用标准库。一个用例验证正常扣库存，另一个故意制造超卖，检查测试能否抓住它。
 
+[![SQLite 示例验收](https://github.com/WilliamsCHY24/WilliamsCHY24/actions/workflows/last-item-check.yml/badge.svg?branch=main)](https://github.com/WilliamsCHY24/WilliamsCHY24/actions/workflows/last-item-check.yml)
+
 ## 我做过的项目
 
 | 项目 | 我负责的部分 |
